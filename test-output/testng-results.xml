@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="1" failed="1" skipped="1">
+  <reporter-output>
+    <line>
+      <![CDATA[OnStart]]>
+    </line>
+    <line>
+      <![CDATA[tc_003Is On start]]>
+    </line>
+    <line>
+      <![CDATA[tc_003Is onTestFailure ]]>
+    </line>
+    <line>
+      <![CDATA[tc_001Is On start]]>
+    </line>
+    <line>
+      <![CDATA[tc_002Is On start]]>
+    </line>
+    <line>
+      <![CDATA[OnFinish]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-15T16:01:30 IST" name="Default suite" finished-at="2025-12-15T16:01:46 IST" duration-ms="15514">
+    <groups>
+    </groups>
+    <test started-at="2025-12-15T16:01:30 IST" name="Default test" finished-at="2025-12-15T16:01:46 IST" duration-ms="15514">
+      <class name="ExtentReports.Sample1">
+        <test-method is-config="true" signature="precondition()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:30 IST" name="precondition" finished-at="2025-12-15T16:01:37 IST" duration-ms="6348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="tc_003()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:37 IST" name="tc_003" finished-at="2025-12-15T16:01:37 IST" duration-ms="581" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at ExtentReports.Sample1.tc_003(Sample1.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[tc_003Is On start]]>
+            </line>
+            <line>
+              <![CDATA[tc_003Is onTestFailure ]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tc_003 -->
+        <test-method is-config="true" signature="postcondition()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:40 IST" name="postcondition" finished-at="2025-12-15T16:01:40 IST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postcondition -->
+        <test-method is-config="true" signature="precondition()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:40 IST" name="precondition" finished-at="2025-12-15T16:01:45 IST" duration-ms="4754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- precondition -->
+        <test-method signature="tc_001()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:45 IST" name="tc_001" finished-at="2025-12-15T16:01:45 IST" duration-ms="772" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[tc_001Is On start]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tc_001 -->
+        <test-method is-config="true" signature="postcondition()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:45 IST" name="postcondition" finished-at="2025-12-15T16:01:46 IST" duration-ms="194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postcondition -->
+        <test-method signature="tc_002()[pri:0, instance:ExtentReports.Sample1@75d4a5c2]" started-at="2025-12-15T16:01:46 IST" name="tc_002" finished-at="2025-12-15T16:01:46 IST" depends-on-methods="ExtentReports.Sample1.tc_003" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method ExtentReports.Sample1.tc_002() on instance ExtentReports.Sample1@75d4a5c2 depends on not successfully finished methods 
+[ExtentReports.Sample1.tc_003() on instance ExtentReports.Sample1@75d4a5c2]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method ExtentReports.Sample1.tc_002() on instance ExtentReports.Sample1@75d4a5c2 depends on not successfully finished methods 
+[ExtentReports.Sample1.tc_003() on instance ExtentReports.Sample1@75d4a5c2]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+            <line>
+              <![CDATA[OnFinish]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tc_002 -->
+      </class> <!-- ExtentReports.Sample1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
